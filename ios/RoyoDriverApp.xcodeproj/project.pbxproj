@@ -1,0 +1,3548 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0713527C284DF8D2A109CE3E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = FAE6202E9A06F6AC43DB4283 /* PrivacyInfo.xcprivacy */; };
+		0E95524F2B62769D007AA49A /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.m */; };
+		0E9552502B62769D007AA49A /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		0E9552512B62769D007AA49A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		0E9552552B62769D007AA49A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		0E9552562B62769D007AA49A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		0E9552582B62769D007AA49A /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		0E95525B2B62769D007AA49A /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		0E95525C2B62769D007AA49A /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		0E95525E2B62769D007AA49A /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		0E9552602B62769D007AA49A /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		0E95526C2B6277C8007AA49A /* KhaleejTimes(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 0E95526B2B6277C8007AA49A /* KhaleejTimes(Production).xcconfig */; };
+		0E95526E2B6277DF007AA49A /* KhaleejTimes(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 0E95526D2B6277DF007AA49A /* KhaleejTimes(Development).xcconfig */; };
+		0E9552702B6277F8007AA49A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0E95526F2B6277F8007AA49A /* Images.xcassets */; };
+		0E9552722B627858007AA49A /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 0E9552712B627858007AA49A /* GoogleService-Info.plist */; };
+		0E9552742B627C45007AA49A /* KhaleejInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 0E9552732B627C45007AA49A /* KhaleejInfo.plist */; };
+		14CE730A58D94534518257DF /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C009850AD6F7331FE3F480CD /* PrivacyInfo.xcprivacy */; };
+		185496A229AF6DDF00E195C8 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.m */; };
+		185496A329AF6DDF00E195C8 /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		185496A429AF6DDF00E195C8 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		185496A729AF6DDF00E195C8 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		185496AB29AF6DDF00E195C8 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		185496AD29AF6DDF00E195C8 /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		185496AE29AF6DDF00E195C8 /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		185496AF29AF6DDF00E195C8 /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		185496B229AF6DDF00E195C8 /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		185496B329AF6DDF00E195C8 /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		18FBE03A29B7598A00619CA5 /* EmartInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 18FBE03929B7598300619CA5 /* EmartInfo.plist */; };
+		1CACCFFC65C9CE8656A4BA3A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 4A719B82B86710C1356FD53D /* PrivacyInfo.xcprivacy */; };
+		3DB075482D6D83D200A2CA2B /* ChatProvidersSDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7CF82D6C74E50037320F /* ChatProvidersSDK.xcframework */; };
+		3DB075492D6D83D200A2CA2B /* ChatProvidersSDK.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7CF82D6C74E50037320F /* ChatProvidersSDK.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3DB0754A2D6D83D200A2CA2B /* ChatSDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7CF92D6C74E50037320F /* ChatSDK.xcframework */; };
+		3DB0754B2D6D83D200A2CA2B /* ChatSDK.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7CF92D6C74E50037320F /* ChatSDK.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3DB0754C2D6D83D200A2CA2B /* CommonUISDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7D052D6C74F90037320F /* CommonUISDK.xcframework */; };
+		3DB0754D2D6D83D200A2CA2B /* CommonUISDK.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7D052D6C74F90037320F /* CommonUISDK.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3DB0754F2D6D83E300A2CA2B /* MessagingAPI.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7CFF2D6C74ED0037320F /* MessagingAPI.xcframework */; };
+		3DB075502D6D83E300A2CA2B /* MessagingAPI.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7CFF2D6C74ED0037320F /* MessagingAPI.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3DB075512D6D83E300A2CA2B /* MessagingSDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7D002D6C74ED0037320F /* MessagingSDK.xcframework */; };
+		3DB075522D6D83E300A2CA2B /* MessagingSDK.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7D002D6C74ED0037320F /* MessagingSDK.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3DB075532D6D83E300A2CA2B /* Razorpay.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7D3A2D6CA21E0037320F /* Razorpay.xcframework */; };
+		3DB075542D6D83E300A2CA2B /* Razorpay.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7D3A2D6CA21E0037320F /* Razorpay.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3DB075552D6D83E300A2CA2B /* SDKConfigurations.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7D062D6C74F90037320F /* SDKConfigurations.xcframework */; };
+		3DB075562D6D83E300A2CA2B /* SDKConfigurations.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3DFD7D062D6C74F90037320F /* SDKConfigurations.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		4E52C5202C8EF6390045C139 /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 4E52C51F2C8EF6390045C139 /* AppDelegate.mm */; };
+		4EA3556A2C8EFF0D005E6A4A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 4EA355692C8EFF0D005E6A4A /* AppDelegate.mm */; };
+		4EA3556B2C8F0065005E6A4A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = ED83E4042BEB687A00CFDE52 /* AppDelegate.mm */; };
+		52B7F079842048A2B1FE8416 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 2F3C126F3D7B022FEB3423B9 /* PrivacyInfo.xcprivacy */; };
+		6D0A67DEDB0070A9220E6BF4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 546B79761D8984B79CBEA5C2 /* PrivacyInfo.xcprivacy */; };
+		6DB0B6A91CCE215B3120C622 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B3AD0A6462D155D6C72734DE /* PrivacyInfo.xcprivacy */; };
+		840F4A2D273FD214002ED470 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		840F4A58273FD214002ED470 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		840F4A5A273FD214002ED470 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		840F4A5B273FD214002ED470 /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		840F4A5C273FD214002ED470 /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		840F4A5D273FD214002ED470 /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		840F4A5E273FD214002ED470 /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		840F4A63273FD214002ED470 /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		840F4B87273FD390002ED470 /* Grub(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 840F4B86273FD390002ED470 /* Grub(Development).xcconfig */; };
+		840F4BC1273FD3AE002ED470 /* Grub(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 840F4BC0273FD3AE002ED470 /* Grub(Production).xcconfig */; };
+		840F4C6C273FD4EE002ED470 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 840F4BFA273FD3BE002ED470 /* Images.xcassets */; };
+		840F4CDE273FD554002ED470 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 840F4CDD273FD554002ED470 /* GoogleService-Info.plist */; };
+		840F4D18273FD591002ED470 /* GrubInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 840F4D17273FD591002ED470 /* GrubInfo.plist */; };
+		84103B2B2742544C00C44661 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.m */; };
+		84103B2D2742544C00C44661 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		84103B5C2742544C00C44661 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		84103B5E2742544C00C44661 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		84103B5F2742544C00C44661 /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		84103B602742544C00C44661 /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		84103B612742544C00C44661 /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		84103B622742544C00C44661 /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		84103B672742544C00C44661 /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		84103BF22742561400C44661 /* Punnet(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 84103BF12742561400C44661 /* Punnet(Development).xcconfig */; };
+		84103C722742563300C44661 /* Punnet(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 84103C712742563300C44661 /* Punnet(Production).xcconfig */; };
+		84103CB32742564500C44661 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 84103CB22742564500C44661 /* Images.xcassets */; };
+		84103CF42742591000C44661 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 84103CF32742591000C44661 /* GoogleService-Info.plist */; };
+		84103D352742593200C44661 /* PunnetInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 84103D342742593200C44661 /* PunnetInfo.plist */; };
+		84103FAD274297C400C44661 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.m */; };
+		84103FAF274297C400C44661 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		84103FE0274297C400C44661 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		84103FE2274297C400C44661 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		84103FE3274297C400C44661 /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		84103FE4274297C400C44661 /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		84103FE5274297C400C44661 /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		84103FE6274297C400C44661 /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		84103FEB274297C400C44661 /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		84104103274298C300C44661 /* Voltaic(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 84104102274298C300C44661 /* Voltaic(Development).xcconfig */; };
+		8410418B274298E000C44661 /* Voltaic(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 8410418A274298DC00C44661 /* Voltaic(Production).xcconfig */; };
+		841041D0274298FB00C44661 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 841041CF274298FB00C44661 /* Images.xcassets */; };
+		8410421527429A4A00C44661 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8410421427429A4A00C44661 /* GoogleService-Info.plist */; };
+		8410425A27429A6900C44661 /* VoltaicInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8410425927429A6900C44661 /* VoltaicInfo.plist */; };
+		841505B32743900300907D84 /* SuelInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 841505B12743900300907D84 /* SuelInfo.plist */; };
+		841506492743928500907D84 /* ElixirInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 841506482743928500907D84 /* ElixirInfo.plist */; };
+		845042252A4C6DB300860751 /* Emart(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 845042242A4C6DB300860751 /* Emart(Development).xcconfig */; };
+		845042292A4C6E6400860751 /* Emart(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 845042282A4C6E6400860751 /* Emart(Production).xcconfig */; };
+		8450422B2A4C6E6F00860751 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8450422A2A4C6E6F00860751 /* Images.xcassets */; };
+		8450422D2A4C6EEA00860751 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8450422C2A4C6EE900860751 /* GoogleService-Info.plist */; };
+		8453A4A22742B1710018C8E4 /* Suel(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 8453A4A12742B1710018C8E4 /* Suel(Development).xcconfig */; };
+		8453A4E92742B1940018C8E4 /* Suel(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 8453A4E82742B1940018C8E4 /* Suel(Production).xcconfig */; };
+		8453A5302742B1A80018C8E4 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8453A52F2742B1A80018C8E4 /* Images.xcassets */; };
+		8453A5BD2742B1F50018C8E4 /* Elixir(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 8453A5BC2742B1F50018C8E4 /* Elixir(Development).xcconfig */; };
+		8453A6042742B2190018C8E4 /* Elixir(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 8453A6032742B2190018C8E4 /* Elixir(Production).xcconfig */; };
+		8453A6062742B22A0018C8E4 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8453A6052742B22A0018C8E4 /* Images.xcassets */; };
+		8453A6922742B3D50018C8E4 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8453A64C2742B3D40018C8E4 /* GoogleService-Info.plist */; };
+		8453A6D92742B4190018C8E4 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8453A6D82742B4190018C8E4 /* GoogleService-Info.plist */; };
+		84961B1727EB05D400B58C31 /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		84961B1E27EB05D400B58C31 /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		84961B2227EB05D400B58C31 /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		84961B2327EB05D400B58C31 /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		84961B2427EB05D400B58C31 /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		84961B2527EB05D400B58C31 /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		84961B2627EB05D400B58C31 /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		84961B2727EB05D400B58C31 /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		84961B2827EB05D400B58C31 /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		84961B2D27EB05D400B58C31 /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		849C204C274398C300B55B60 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		849C2080274398C300B55B60 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		849C2082274398C300B55B60 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		849C2083274398C300B55B60 /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		849C2084274398C300B55B60 /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		849C2085274398C300B55B60 /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		849C2086274398C300B55B60 /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		849C208B274398C300B55B60 /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		849C2182274399FD00B55B60 /* GoKab(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 849C2181274399FD00B55B60 /* GoKab(Development).xcconfig */; };
+		849C221627439A1E00B55B60 /* GoKab(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 849C221527439A1E00B55B60 /* GoKab(Production).xcconfig */; };
+		849C226127439A3300B55B60 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 849C226027439A3300B55B60 /* Images.xcassets */; };
+		849C22AC27439A9300B55B60 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 849C22AB27439A9300B55B60 /* GoogleService-Info.plist */; };
+		84AF045E2742AFCC00FA07EE /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.m */; };
+		84AF04602742AFCC00FA07EE /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		84AF04912742AFCC00FA07EE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		84AF04932742AFCC00FA07EE /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		84AF04942742AFCC00FA07EE /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		84AF04952742AFCC00FA07EE /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		84AF04962742AFCC00FA07EE /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		84AF04972742AFCC00FA07EE /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		84AF049C2742AFCC00FA07EE /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		84AF04AA2742B06600FA07EE /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.m */; };
+		84AF04AC2742B06600FA07EE /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		84AF04DD2742B06600FA07EE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		84AF04DF2742B06600FA07EE /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		84AF04E02742B06600FA07EE /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		84AF04E12742B06600FA07EE /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		84AF04E22742B06600FA07EE /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		84AF04E32742B06600FA07EE /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		84AF04E82742B06600FA07EE /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		84C206B82742762600C82ABC /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		84C206E92742762600C82ABC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		84C206EB2742762600C82ABC /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		84C206EC2742762600C82ABC /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		84C206ED2742762600C82ABC /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		84C206EE2742762600C82ABC /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		84C206EF2742762600C82ABC /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		84C206F42742762600C82ABC /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		84C207472742765F00C82ABC /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		84C207782742765F00C82ABC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		84C2077A2742765F00C82ABC /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		84C2077B2742765F00C82ABC /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		84C2077C2742765F00C82ABC /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		84C2077D2742765F00C82ABC /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		84C2077E2742765F00C82ABC /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		84C207832742765F00C82ABC /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		84C2093C274279C800C82ABC /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 84C2093B274279C800C82ABC /* Images.xcassets */; };
+		84C209C727427A3700C82ABC /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 84C20981274279D500C82ABC /* Images.xcassets */; };
+		84C20A5127427A5200C82ABC /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 84C20A5027427A5100C82ABC /* GoogleService-Info.plist */; };
+		84C20A9727427A6900C82ABC /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 84C20A9627427A6900C82ABC /* GoogleService-Info.plist */; };
+		84C20ADD27427AA200C82ABC /* Zest(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 84C20ADC27427AA200C82ABC /* Zest(Production).xcconfig */; };
+		84C20B2327427ABB00C82ABC /* Zest(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 84C20B2227427ABB00C82ABC /* Zest(Development).xcconfig */; };
+		84C20B6927427AD800C82ABC /* Ace(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 84C20B6827427AD800C82ABC /* Ace(Development).xcconfig */; };
+		84C20BAF27427AEB00C82ABC /* Ace(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 84C20BAE27427AEB00C82ABC /* Ace(Production).xcconfig */; };
+		84C20BF527427BB300C82ABC /* AceInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 84C20BF427427BB300C82ABC /* AceInfo.plist */; };
+		84C20C3B27427BC600C82ABC /* ZestInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 84C20C3A27427BC600C82ABC /* ZestInfo.plist */; };
+		84C20F42274284DB00C82ABC /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.m */; };
+		84C20F44274284DB00C82ABC /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		84C20F76274284DB00C82ABC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		84C20F78274284DB00C82ABC /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		84C20F79274284DB00C82ABC /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		84C20F7A274284DB00C82ABC /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		84C20F7B274284DB00C82ABC /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		84C20F7C274284DB00C82ABC /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		84C20F81274284DB00C82ABC /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		84C20FD42742850200C82ABC /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.m */; };
+		84C20FD62742850200C82ABC /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		84C210082742850200C82ABC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		84C2100A2742850200C82ABC /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		84C2100B2742850200C82ABC /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		84C2100C2742850200C82ABC /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		84C2100D2742850200C82ABC /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		84C2100E2742850200C82ABC /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		84C210132742850200C82ABC /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		84C210AC274285DE00C82ABC /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 84C210AB274285DE00C82ABC /* Images.xcassets */; };
+		84C210F4274285EB00C82ABC /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 84C210F3274285EB00C82ABC /* Images.xcassets */; };
+		84C21256274286CE00C82ABC /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 84C21255274286CD00C82ABC /* GoogleService-Info.plist */; };
+		84C2129E274286F800C82ABC /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 84C2129D274286F700C82ABC /* GoogleService-Info.plist */; };
+		84C212E62742873A00C82ABC /* Homeric(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 84C212E52742873A00C82ABC /* Homeric(Production).xcconfig */; };
+		84C2132E2742877600C82ABC /* Homeric(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 84C2132D2742877600C82ABC /* Homeric(Development).xcconfig */; };
+		84C213762742879100C82ABC /* Gusto(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 84C213752742879100C82ABC /* Gusto(Development).xcconfig */; };
+		84C213BE274287A700C82ABC /* Gusto(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 84C213BD274287A700C82ABC /* Gusto(Production).xcconfig */; };
+		84C214062742882700C82ABC /* GustoInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 84C214052742882700C82ABC /* GustoInfo.plist */; };
+		84C2144E2742883E00C82ABC /* HomericInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 84C2144D2742883E00C82ABC /* HomericInfo.plist */; };
+		95BF85C48565CBE4D8E276BD /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F774EE64319632A1752C19DC /* PrivacyInfo.xcprivacy */; };
+		A20C03A96BFFC459153001E9 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = E6315016B1C81A8587F4653D /* PrivacyInfo.xcprivacy */; };
+		A784F8816BFF9B8610F0C1B4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 5954D811E9013628F489ED66 /* PrivacyInfo.xcprivacy */; };
+		ADE0D58FF02965C18710D5F0 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6F33746757D6EBB233E4B517 /* PrivacyInfo.xcprivacy */; };
+		D1DF3A24A805992FD557F7FF /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 416EAA6771364917E617CB60 /* PrivacyInfo.xcprivacy */; };
+		D37649AC6E66B6E7070B1AE4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = FED0DA4D4D3CDEC683EC2CC4 /* PrivacyInfo.xcprivacy */; };
+		D54F361B197E5CCCB9866178 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 09D9D592F0D186B45EEED5E2 /* PrivacyInfo.xcprivacy */; };
+		D6081F0D904E63553AC2310B /* libPods-available_pods-Payanam.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 500508ED892A356D73FB4474 /* libPods-available_pods-Payanam.a */; };
+		E81783B3285C840A009B2056 /* Spa(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = E81783B2285C8409009B2056 /* Spa(Development).xcconfig */; };
+		E81783B5285C842B009B2056 /* Spa(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = E81783B4285C842B009B2056 /* Spa(Production).xcconfig */; };
+		E81783B7285C8449009B2056 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E81783B6285C8449009B2056 /* Images.xcassets */; };
+		E81783B9285C84F0009B2056 /* SpaInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = E81783B8285C84F0009B2056 /* SpaInfo.plist */; };
+		E81783BC285C8791009B2056 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = E81783BB285C8790009B2056 /* GoogleService-Info.plist */; };
+		E8C8AAE5285C814700CB232D /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.m */; };
+		E8C8AAE6285C814700CB232D /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		E8C8AAE7285C814700CB232D /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		E8C8AAEB285C814700CB232D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		E8C8AAEE285C814700CB232D /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		E8C8AAEF285C814700CB232D /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		E8C8AAF0285C814700CB232D /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		E8C8AAF2285C814700CB232D /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		E8C8AAF3285C814700CB232D /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		E8C8AAF7285C814700CB232D /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		ED83E4052BEB687A00CFDE52 /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = ED83E4042BEB687A00CFDE52 /* AppDelegate.mm */; };
+		EE38250B2CB7D337005C0E42 /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = ED83E4042BEB687A00CFDE52 /* AppDelegate.mm */; };
+		EE38250C2CB7D337005C0E42 /* RoyoDriverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */; };
+		EE38250D2CB7D337005C0E42 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		EE3825112CB7D337005C0E42 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 84C2093B274279C800C82ABC /* Images.xcassets */; };
+		EE3825122CB7D337005C0E42 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		EE3825142CB7D337005C0E42 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		EE3825152CB7D337005C0E42 /* campton-light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC426E9E6D20066EEEE /* campton-light.ttf */; };
+		EE3825162CB7D337005C0E42 /* campton-medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */; };
+		EE3825172CB7D337005C0E42 /* notification.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 84C27C3E270EFAF100C30CA4 /* notification.mp3 */; };
+		EE38251B2CB7D337005C0E42 /* campton-book.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC526E9E6D20066EEEE /* campton-book.ttf */; };
+		EE38251C2CB7D337005C0E42 /* campton-semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */; };
+		EE3825262CB7D34D005C0E42 /* PayanamInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = EE3825242CB7D34D005C0E42 /* PayanamInfo.plist */; };
+		EE38252C2CB7D358005C0E42 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = EE3825272CB7D358005C0E42 /* GoogleService-Info.plist */; };
+		EE38252D2CB7D358005C0E42 /* Payanam(Development).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = EE3825292CB7D358005C0E42 /* Payanam(Development).xcconfig */; };
+		EE38252E2CB7D358005C0E42 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EE3825282CB7D358005C0E42 /* Images.xcassets */; };
+		EE38252F2CB7D358005C0E42 /* Payanam(Production).xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = EE38252A2CB7D358005C0E42 /* Payanam(Production).xcconfig */; };
+		F2BA9C2BF70B608AA9236B91 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7622B1FD84C15D708EF86B11 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3DB0754E2D6D83D200A2CA2B /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				3DB075522D6D83E300A2CA2B /* MessagingSDK.xcframework in Embed Frameworks */,
+				3DB075542D6D83E300A2CA2B /* Razorpay.xcframework in Embed Frameworks */,
+				3DB0754B2D6D83D200A2CA2B /* ChatSDK.xcframework in Embed Frameworks */,
+				3DB0754D2D6D83D200A2CA2B /* CommonUISDK.xcframework in Embed Frameworks */,
+				3DB075492D6D83D200A2CA2B /* ChatProvidersSDK.xcframework in Embed Frameworks */,
+				3DB075562D6D83E300A2CA2B /* SDKConfigurations.xcframework in Embed Frameworks */,
+				3DB075502D6D83E300A2CA2B /* MessagingAPI.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		09D9D592F0D186B45EEED5E2 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		0E9552682B62769D007AA49A /* KhaleejTimes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KhaleejTimes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0E9552692B62769D007AA49A /* Emart copy-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Emart copy-Info.plist"; path = "/Users/cbl/Desktop/RoyoDispatch/ios/Emart copy-Info.plist"; sourceTree = "<absolute>"; };
+		0E95526B2B6277C8007AA49A /* KhaleejTimes(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "KhaleejTimes(Production).xcconfig"; sourceTree = "<group>"; };
+		0E95526D2B6277DF007AA49A /* KhaleejTimes(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "KhaleejTimes(Development).xcconfig"; sourceTree = "<group>"; };
+		0E95526F2B6277F8007AA49A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		0E9552712B627858007AA49A /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		0E9552732B627C45007AA49A /* KhaleejInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = KhaleejInfo.plist; sourceTree = "<group>"; };
+		0E9552752B627F33007AA49A /* KhaleejTimes.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KhaleejTimes.entitlements; sourceTree = "<group>"; };
+		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = RoyoDriverApp/AppDelegate.h; sourceTree = "<group>"; };
+		13B07FB01A68108700A75B9A /* AppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = AppDelegate.m; path = RoyoDriverApp/AppDelegate.m; sourceTree = "<group>"; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = RoyoDriverApp/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = RoyoDriverApp/main.m; sourceTree = "<group>"; };
+		185496B929AF6DDF00E195C8 /* Emart.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Emart.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		18FBE03929B7598300619CA5 /* EmartInfo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = EmartInfo.plist; sourceTree = "<group>"; };
+		2F3C126F3D7B022FEB3423B9 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		39C0CD9EA613C51582CAF4AD /* Pods-available_pods-Payanam.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-available_pods-Payanam.debug.xcconfig"; path = "Target Support Files/Pods-available_pods-Payanam/Pods-available_pods-Payanam.debug.xcconfig"; sourceTree = "<group>"; };
+		3DFD7CF82D6C74E50037320F /* ChatProvidersSDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = ChatProvidersSDK.xcframework; path = Pods/ZendeskChatProvidersSDK/ChatProvidersSDK.xcframework; sourceTree = "<group>"; };
+		3DFD7CF92D6C74E50037320F /* ChatSDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = ChatSDK.xcframework; path = Pods/ZendeskChatSDK/ChatSDK.xcframework; sourceTree = "<group>"; };
+		3DFD7CFF2D6C74ED0037320F /* MessagingAPI.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = MessagingAPI.xcframework; path = Pods/ZendeskMessagingAPISDK/MessagingAPI.xcframework; sourceTree = "<group>"; };
+		3DFD7D002D6C74ED0037320F /* MessagingSDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = MessagingSDK.xcframework; path = Pods/ZendeskMessagingSDK/MessagingSDK.xcframework; sourceTree = "<group>"; };
+		3DFD7D052D6C74F90037320F /* CommonUISDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = CommonUISDK.xcframework; path = Pods/ZendeskCommonUISDK/CommonUISDK.xcframework; sourceTree = "<group>"; };
+		3DFD7D062D6C74F90037320F /* SDKConfigurations.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = SDKConfigurations.xcframework; path = Pods/ZendeskSDKConfigurationsSDK/SDKConfigurations.xcframework; sourceTree = "<group>"; };
+		3DFD7D3A2D6CA21E0037320F /* Razorpay.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = Razorpay.xcframework; path = "Pods/razorpay-pod/Pod/Razorpay.xcframework"; sourceTree = "<group>"; };
+		416EAA6771364917E617CB60 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		4A719B82B86710C1356FD53D /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		4E52C51F2C8EF6390045C139 /* AppDelegate.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = RoyoDriverApp/AppDelegate.mm; sourceTree = "<group>"; };
+		4EA355692C8EFF0D005E6A4A /* AppDelegate.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = RoyoDriverApp/AppDelegate.mm; sourceTree = "<group>"; };
+		500508ED892A356D73FB4474 /* libPods-available_pods-Payanam.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-available_pods-Payanam.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		546B79761D8984B79CBEA5C2 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		5954D811E9013628F489ED66 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		6F33746757D6EBB233E4B517 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		7622B1FD84C15D708EF86B11 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = RoyoDriverApp/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		840F4A6B273FD214002ED470 /* Grub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Grub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		840F4B86273FD390002ED470 /* Grub(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Grub(Development).xcconfig"; sourceTree = "<group>"; };
+		840F4BC0273FD3AE002ED470 /* Grub(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Grub(Production).xcconfig"; sourceTree = "<group>"; };
+		840F4BFA273FD3BE002ED470 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		840F4CDD273FD554002ED470 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		840F4D17273FD591002ED470 /* GrubInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = GrubInfo.plist; sourceTree = "<group>"; };
+		84103B6F2742544C00C44661 /* Punnet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Punnet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		84103BF12742561400C44661 /* Punnet(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Punnet(Development).xcconfig"; sourceTree = "<group>"; };
+		84103C712742563300C44661 /* Punnet(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Punnet(Production).xcconfig"; sourceTree = "<group>"; };
+		84103CB22742564500C44661 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		84103CF32742591000C44661 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		84103D342742593200C44661 /* PunnetInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PunnetInfo.plist; sourceTree = "<group>"; };
+		84103FF3274297C400C44661 /* Voltaic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Voltaic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		84104102274298C300C44661 /* Voltaic(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Voltaic(Development).xcconfig"; sourceTree = "<group>"; };
+		8410418A274298DC00C44661 /* Voltaic(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Voltaic(Production).xcconfig"; sourceTree = "<group>"; };
+		841041CF274298FB00C44661 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		8410421427429A4A00C44661 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		8410425927429A6900C44661 /* VoltaicInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = VoltaicInfo.plist; sourceTree = "<group>"; };
+		841505B12743900300907D84 /* SuelInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = SuelInfo.plist; sourceTree = "<group>"; };
+		841506482743928500907D84 /* ElixirInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = ElixirInfo.plist; sourceTree = "<group>"; };
+		845042242A4C6DB300860751 /* Emart(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Emart(Development).xcconfig"; sourceTree = "<group>"; };
+		845042282A4C6E6400860751 /* Emart(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Emart(Production).xcconfig"; sourceTree = "<group>"; };
+		8450422A2A4C6E6F00860751 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		8450422C2A4C6EE900860751 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		8453A4A12742B1710018C8E4 /* Suel(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Suel(Development).xcconfig"; sourceTree = "<group>"; };
+		8453A4E82742B1940018C8E4 /* Suel(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Suel(Production).xcconfig"; sourceTree = "<group>"; };
+		8453A52F2742B1A80018C8E4 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		8453A5BC2742B1F50018C8E4 /* Elixir(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Elixir(Development).xcconfig"; sourceTree = "<group>"; };
+		8453A6032742B2190018C8E4 /* Elixir(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Elixir(Production).xcconfig"; sourceTree = "<group>"; };
+		8453A6052742B22A0018C8E4 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		8453A64C2742B3D40018C8E4 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		8453A6D82742B4190018C8E4 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		845B37B527CCF974005FF576 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		847EFFCC270AE8FA004251BE /* RoyoDriverAppRelease.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = RoyoDriverAppRelease.entitlements; path = RoyoDriverApp/RoyoDriverAppRelease.entitlements; sourceTree = "<group>"; };
+		84836A5F273D264100735B91 /* GoKabInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = GoKabInfo.plist; sourceTree = "<group>"; };
+		84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoyoDriverApp.swift; sourceTree = "<group>"; };
+		84961CAA27EB061C00B58C31 /* RoyoDriverApp-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "RoyoDriverApp-Bridging-Header.h"; sourceTree = "<group>"; };
+		849C2093274398C300B55B60 /* GoKab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GoKab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		849C2181274399FD00B55B60 /* GoKab(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "GoKab(Development).xcconfig"; sourceTree = "<group>"; };
+		849C221527439A1E00B55B60 /* GoKab(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "GoKab(Production).xcconfig"; sourceTree = "<group>"; };
+		849C226027439A3300B55B60 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		849C22AB27439A9300B55B60 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		84AF04A42742AFCC00FA07EE /* Suel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Suel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		84AF04F02742B06600FA07EE /* Elixir.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Elixir.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		84C206FC2742762600C82ABC /* Ace.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ace.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		84C2078B2742765F00C82ABC /* Zest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Zest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		84C2093B274279C800C82ABC /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		84C20981274279D500C82ABC /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		84C20A5027427A5100C82ABC /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		84C20A9627427A6900C82ABC /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		84C20ADC27427AA200C82ABC /* Zest(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Zest(Production).xcconfig"; sourceTree = "<group>"; };
+		84C20B2227427ABB00C82ABC /* Zest(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Zest(Development).xcconfig"; sourceTree = "<group>"; };
+		84C20B6827427AD800C82ABC /* Ace(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Ace(Development).xcconfig"; sourceTree = "<group>"; };
+		84C20BAE27427AEB00C82ABC /* Ace(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Ace(Production).xcconfig"; sourceTree = "<group>"; };
+		84C20BF427427BB300C82ABC /* AceInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = AceInfo.plist; sourceTree = "<group>"; };
+		84C20C3A27427BC600C82ABC /* ZestInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = ZestInfo.plist; sourceTree = "<group>"; };
+		84C20F89274284DB00C82ABC /* Gusto.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Gusto.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		84C2101B2742850200C82ABC /* Homeric.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Homeric.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		84C210AB274285DE00C82ABC /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		84C210F3274285EB00C82ABC /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		84C21255274286CD00C82ABC /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		84C2129D274286F700C82ABC /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		84C212E52742873A00C82ABC /* Homeric(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Homeric(Production).xcconfig"; sourceTree = "<group>"; };
+		84C2132D2742877600C82ABC /* Homeric(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Homeric(Development).xcconfig"; sourceTree = "<group>"; };
+		84C213752742879100C82ABC /* Gusto(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Gusto(Development).xcconfig"; sourceTree = "<group>"; };
+		84C213BD274287A700C82ABC /* Gusto(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Gusto(Production).xcconfig"; sourceTree = "<group>"; };
+		84C214052742882700C82ABC /* GustoInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = GustoInfo.plist; sourceTree = "<group>"; };
+		84C2144D2742883E00C82ABC /* HomericInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = HomericInfo.plist; sourceTree = "<group>"; };
+		84C27C3E270EFAF100C30CA4 /* notification.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = notification.mp3; sourceTree = "<group>"; };
+		84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "campton-semibold.ttf"; sourceTree = "<group>"; };
+		84CE2BC426E9E6D20066EEEE /* campton-light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "campton-light.ttf"; sourceTree = "<group>"; };
+		84CE2BC526E9E6D20066EEEE /* campton-book.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "campton-book.ttf"; sourceTree = "<group>"; };
+		84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "campton-medium.ttf"; sourceTree = "<group>"; };
+		B3AD0A6462D155D6C72734DE /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B99FCBD7D1C8DFAB410E274F /* Pods-available_pods-Payanam.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-available_pods-Payanam.release.xcconfig"; path = "Target Support Files/Pods-available_pods-Payanam/Pods-available_pods-Payanam.release.xcconfig"; sourceTree = "<group>"; };
+		C009850AD6F7331FE3F480CD /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		E6315016B1C81A8587F4653D /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		E81783B2285C8409009B2056 /* Spa(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Spa(Development).xcconfig"; sourceTree = "<group>"; };
+		E81783B4285C842B009B2056 /* Spa(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Spa(Production).xcconfig"; sourceTree = "<group>"; };
+		E81783B6285C8449009B2056 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		E81783B8285C84F0009B2056 /* SpaInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = SpaInfo.plist; sourceTree = "<group>"; };
+		E81783BB285C8790009B2056 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		E8C8AAFE285C814700CB232D /* Spa.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Spa.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		ED83E4042BEB687A00CFDE52 /* AppDelegate.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = RoyoDriverApp/AppDelegate.mm; sourceTree = "<group>"; };
+		EE3825232CB7D337005C0E42 /* Payanam.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Payanam.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EE3825242CB7D34D005C0E42 /* PayanamInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PayanamInfo.plist; sourceTree = "<group>"; };
+		EE3825272CB7D358005C0E42 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		EE3825282CB7D358005C0E42 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		EE3825292CB7D358005C0E42 /* Payanam(Development).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Payanam(Development).xcconfig"; sourceTree = "<group>"; };
+		EE38252A2CB7D358005C0E42 /* Payanam(Production).xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Payanam(Production).xcconfig"; sourceTree = "<group>"; };
+		F774EE64319632A1752C19DC /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		FAE6202E9A06F6AC43DB4283 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		FED0DA4D4D3CDEC683EC2CC4 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0E9552522B62769D007AA49A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		185496A529AF6DDF00E195C8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		840F4A2E273FD214002ED470 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84103B2E2742544C00C44661 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84103FB0274297C400C44661 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		849C204D274398C300B55B60 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84AF04612742AFCC00FA07EE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84AF04AD2742B06600FA07EE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84C206B92742762600C82ABC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84C207482742765F00C82ABC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84C20F45274284DB00C82ABC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84C20FD72742850200C82ABC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E8C8AAE8285C814700CB232D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE38250E2CB7D337005C0E42 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3DB0754A2D6D83D200A2CA2B /* ChatSDK.xcframework in Frameworks */,
+				3DB075552D6D83E300A2CA2B /* SDKConfigurations.xcframework in Frameworks */,
+				3DB075512D6D83E300A2CA2B /* MessagingSDK.xcframework in Frameworks */,
+				3DB0754F2D6D83E300A2CA2B /* MessagingAPI.xcframework in Frameworks */,
+				D6081F0D904E63553AC2310B /* libPods-available_pods-Payanam.a in Frameworks */,
+				3DB075532D6D83E300A2CA2B /* Razorpay.xcframework in Frameworks */,
+				3DB075482D6D83D200A2CA2B /* ChatProvidersSDK.xcframework in Frameworks */,
+				3DB0754C2D6D83D200A2CA2B /* CommonUISDK.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0E95526A2B6276C6007AA49A /* KhaleejTimes */ = {
+			isa = PBXGroup;
+			children = (
+				0E9552712B627858007AA49A /* GoogleService-Info.plist */,
+				0E95526B2B6277C8007AA49A /* KhaleejTimes(Production).xcconfig */,
+				0E95526D2B6277DF007AA49A /* KhaleejTimes(Development).xcconfig */,
+				0E95526F2B6277F8007AA49A /* Images.xcassets */,
+			);
+			path = KhaleejTimes;
+			sourceTree = "<group>";
+		};
+		13B07FAE1A68108700A75B9A /* RoyoDriverApp */ = {
+			isa = PBXGroup;
+			children = (
+				8404E57D271EDFE4000D6E95 /* Plists */,
+				84CE2BC226E9E6B80066EEEE /* Fonts */,
+				84E4480A26E8C50700452095 /* Configs */,
+				13B07FAF1A68108700A75B9A /* AppDelegate.h */,
+				13B07FB01A68108700A75B9A /* AppDelegate.m */,
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
+				13B07FB71A68108700A75B9A /* main.m */,
+			);
+			name = RoyoDriverApp;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3DFD7D3A2D6CA21E0037320F /* Razorpay.xcframework */,
+				3DFD7D052D6C74F90037320F /* CommonUISDK.xcframework */,
+				3DFD7D062D6C74F90037320F /* SDKConfigurations.xcframework */,
+				3DFD7CFF2D6C74ED0037320F /* MessagingAPI.xcframework */,
+				3DFD7D002D6C74ED0037320F /* MessagingSDK.xcframework */,
+				3DFD7CF82D6C74E50037320F /* ChatProvidersSDK.xcframework */,
+				3DFD7CF92D6C74E50037320F /* ChatSDK.xcframework */,
+				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				500508ED892A356D73FB4474 /* libPods-available_pods-Payanam.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				ED83E4042BEB687A00CFDE52 /* AppDelegate.mm */,
+				4E52C51F2C8EF6390045C139 /* AppDelegate.mm */,
+				4EA355692C8EFF0D005E6A4A /* AppDelegate.mm */,
+				0E9552752B627F33007AA49A /* KhaleejTimes.entitlements */,
+				F49EB8FB28AE7085002888DE /* Resources-iPad */,
+				84961CAA27EB061C00B58C31 /* RoyoDriverApp-Bridging-Header.h */,
+				84961AE127EB05D300B58C31 /* RoyoDriverApp.swift */,
+				84C27C3E270EFAF100C30CA4 /* notification.mp3 */,
+				847EFFCC270AE8FA004251BE /* RoyoDriverAppRelease.entitlements */,
+				13B07FAE1A68108700A75B9A /* RoyoDriverApp */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				CF572E3A7184357FCBFC05E9 /* Pods */,
+				8437918E272ADA2B0020A606 /* Recovered References */,
+				0E9552692B62769D007AA49A /* Emart copy-Info.plist */,
+				546B79761D8984B79CBEA5C2 /* PrivacyInfo.xcprivacy */,
+				FAE6202E9A06F6AC43DB4283 /* PrivacyInfo.xcprivacy */,
+				2F3C126F3D7B022FEB3423B9 /* PrivacyInfo.xcprivacy */,
+				C009850AD6F7331FE3F480CD /* PrivacyInfo.xcprivacy */,
+				6F33746757D6EBB233E4B517 /* PrivacyInfo.xcprivacy */,
+				FED0DA4D4D3CDEC683EC2CC4 /* PrivacyInfo.xcprivacy */,
+				E6315016B1C81A8587F4653D /* PrivacyInfo.xcprivacy */,
+				F774EE64319632A1752C19DC /* PrivacyInfo.xcprivacy */,
+				416EAA6771364917E617CB60 /* PrivacyInfo.xcprivacy */,
+				09D9D592F0D186B45EEED5E2 /* PrivacyInfo.xcprivacy */,
+				B3AD0A6462D155D6C72734DE /* PrivacyInfo.xcprivacy */,
+				7622B1FD84C15D708EF86B11 /* PrivacyInfo.xcprivacy */,
+				4A719B82B86710C1356FD53D /* PrivacyInfo.xcprivacy */,
+				5954D811E9013628F489ED66 /* PrivacyInfo.xcprivacy */,
+			);
+			indentWidth = 0;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				840F4A6B273FD214002ED470 /* Grub.app */,
+				84103B6F2742544C00C44661 /* Punnet.app */,
+				84103FF3274297C400C44661 /* Voltaic.app */,
+				84AF04A42742AFCC00FA07EE /* Suel.app */,
+				84AF04F02742B06600FA07EE /* Elixir.app */,
+				84C206FC2742762600C82ABC /* Ace.app */,
+				84C2078B2742765F00C82ABC /* Zest.app */,
+				84C20F89274284DB00C82ABC /* Gusto.app */,
+				84C2101B2742850200C82ABC /* Homeric.app */,
+				849C2093274398C300B55B60 /* GoKab.app */,
+				E8C8AAFE285C814700CB232D /* Spa.app */,
+				185496B929AF6DDF00E195C8 /* Emart.app */,
+				0E9552682B62769D007AA49A /* KhaleejTimes.app */,
+				EE3825232CB7D337005C0E42 /* Payanam.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8404E57D271EDFE4000D6E95 /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				EE3825242CB7D34D005C0E42 /* PayanamInfo.plist */,
+				18FBE03929B7598300619CA5 /* EmartInfo.plist */,
+				84C20BF427427BB300C82ABC /* AceInfo.plist */,
+				841506482743928500907D84 /* ElixirInfo.plist */,
+				84836A5F273D264100735B91 /* GoKabInfo.plist */,
+				840F4D17273FD591002ED470 /* GrubInfo.plist */,
+				84C214052742882700C82ABC /* GustoInfo.plist */,
+				84C2144D2742883E00C82ABC /* HomericInfo.plist */,
+				84103D342742593200C44661 /* PunnetInfo.plist */,
+				E81783B8285C84F0009B2056 /* SpaInfo.plist */,
+				841505B12743900300907D84 /* SuelInfo.plist */,
+				8410425927429A6900C44661 /* VoltaicInfo.plist */,
+				84C20C3A27427BC600C82ABC /* ZestInfo.plist */,
+				0E9552732B627C45007AA49A /* KhaleejInfo.plist */,
+			);
+			path = Plists;
+			sourceTree = "<group>";
+		};
+		840F4B15273FD369002ED470 /* Grub */ = {
+			isa = PBXGroup;
+			children = (
+				840F4CDD273FD554002ED470 /* GoogleService-Info.plist */,
+				840F4B86273FD390002ED470 /* Grub(Development).xcconfig */,
+				840F4BC0273FD3AE002ED470 /* Grub(Production).xcconfig */,
+				840F4BFA273FD3BE002ED470 /* Images.xcassets */,
+			);
+			path = Grub;
+			sourceTree = "<group>";
+		};
+		84103BF0274255F100C44661 /* Punnet */ = {
+			isa = PBXGroup;
+			children = (
+				84103CF32742591000C44661 /* GoogleService-Info.plist */,
+				84103BF12742561400C44661 /* Punnet(Development).xcconfig */,
+				84103C712742563300C44661 /* Punnet(Production).xcconfig */,
+				84103CB22742564500C44661 /* Images.xcassets */,
+			);
+			path = Punnet;
+			sourceTree = "<group>";
+		};
+		841041012742989800C44661 /* Voltaic */ = {
+			isa = PBXGroup;
+			children = (
+				8410421427429A4A00C44661 /* GoogleService-Info.plist */,
+				84104102274298C300C44661 /* Voltaic(Development).xcconfig */,
+				8410418A274298DC00C44661 /* Voltaic(Production).xcconfig */,
+				841041CF274298FB00C44661 /* Images.xcassets */,
+			);
+			path = Voltaic;
+			sourceTree = "<group>";
+		};
+		8437918E272ADA2B0020A606 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				845B37B527CCF974005FF576 /* GoogleService-Info.plist */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		845042232A4C6D8F00860751 /* Emart */ = {
+			isa = PBXGroup;
+			children = (
+				8450422C2A4C6EE900860751 /* GoogleService-Info.plist */,
+				845042242A4C6DB300860751 /* Emart(Development).xcconfig */,
+				845042282A4C6E6400860751 /* Emart(Production).xcconfig */,
+				8450422A2A4C6E6F00860751 /* Images.xcassets */,
+			);
+			path = Emart;
+			sourceTree = "<group>";
+		};
+		8453A45B2742B1430018C8E4 /* Suel */ = {
+			isa = PBXGroup;
+			children = (
+				8453A6D82742B4190018C8E4 /* GoogleService-Info.plist */,
+				8453A4A12742B1710018C8E4 /* Suel(Development).xcconfig */,
+				8453A4E82742B1940018C8E4 /* Suel(Production).xcconfig */,
+				8453A52F2742B1A80018C8E4 /* Images.xcassets */,
+			);
+			path = Suel;
+			sourceTree = "<group>";
+		};
+		8453A5312742B1C00018C8E4 /* Elixir */ = {
+			isa = PBXGroup;
+			children = (
+				8453A64C2742B3D40018C8E4 /* GoogleService-Info.plist */,
+				8453A5BC2742B1F50018C8E4 /* Elixir(Development).xcconfig */,
+				8453A6032742B2190018C8E4 /* Elixir(Production).xcconfig */,
+				8453A6052742B22A0018C8E4 /* Images.xcassets */,
+			);
+			path = Elixir;
+			sourceTree = "<group>";
+		};
+		849C2180274399D900B55B60 /* GoKab */ = {
+			isa = PBXGroup;
+			children = (
+				849C22AB27439A9300B55B60 /* GoogleService-Info.plist */,
+				849C2181274399FD00B55B60 /* GoKab(Development).xcconfig */,
+				849C221527439A1E00B55B60 /* GoKab(Production).xcconfig */,
+				849C226027439A3300B55B60 /* Images.xcassets */,
+			);
+			path = GoKab;
+			sourceTree = "<group>";
+		};
+		84C20939274279A600C82ABC /* Zest */ = {
+			isa = PBXGroup;
+			children = (
+				84C20A9627427A6900C82ABC /* GoogleService-Info.plist */,
+				84C20981274279D500C82ABC /* Images.xcassets */,
+				84C20ADC27427AA200C82ABC /* Zest(Production).xcconfig */,
+				84C20B2227427ABB00C82ABC /* Zest(Development).xcconfig */,
+			);
+			path = Zest;
+			sourceTree = "<group>";
+		};
+		84C2093A274279B000C82ABC /* Ace */ = {
+			isa = PBXGroup;
+			children = (
+				84C20A5027427A5100C82ABC /* GoogleService-Info.plist */,
+				84C2093B274279C800C82ABC /* Images.xcassets */,
+				84C20B6827427AD800C82ABC /* Ace(Development).xcconfig */,
+				84C20BAE27427AEB00C82ABC /* Ace(Production).xcconfig */,
+			);
+			path = Ace;
+			sourceTree = "<group>";
+		};
+		84C210A9274285B900C82ABC /* Gusto */ = {
+			isa = PBXGroup;
+			children = (
+				84C2129D274286F700C82ABC /* GoogleService-Info.plist */,
+				84C210F3274285EB00C82ABC /* Images.xcassets */,
+				84C213752742879100C82ABC /* Gusto(Development).xcconfig */,
+				84C213BD274287A700C82ABC /* Gusto(Production).xcconfig */,
+			);
+			path = Gusto;
+			sourceTree = "<group>";
+		};
+		84C210AA274285C100C82ABC /* Homeric */ = {
+			isa = PBXGroup;
+			children = (
+				84C21255274286CD00C82ABC /* GoogleService-Info.plist */,
+				84C210AB274285DE00C82ABC /* Images.xcassets */,
+				84C212E52742873A00C82ABC /* Homeric(Production).xcconfig */,
+				84C2132D2742877600C82ABC /* Homeric(Development).xcconfig */,
+			);
+			path = Homeric;
+			sourceTree = "<group>";
+		};
+		84CE2BC226E9E6B80066EEEE /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				84CE2BC526E9E6D20066EEEE /* campton-book.ttf */,
+				84CE2BC426E9E6D20066EEEE /* campton-light.ttf */,
+				84CE2BC626E9E6D20066EEEE /* campton-medium.ttf */,
+				84CE2BC326E9E6D20066EEEE /* campton-semibold.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		84E4480A26E8C50700452095 /* Configs */ = {
+			isa = PBXGroup;
+			children = (
+				EE38252B2CB7D358005C0E42 /* Payanam */,
+				0E95526A2B6276C6007AA49A /* KhaleejTimes */,
+				845042232A4C6D8F00860751 /* Emart */,
+				E81783B1285C839B009B2056 /* Spa */,
+				849C2180274399D900B55B60 /* GoKab */,
+				8453A5312742B1C00018C8E4 /* Elixir */,
+				8453A45B2742B1430018C8E4 /* Suel */,
+				841041012742989800C44661 /* Voltaic */,
+				84C210AA274285C100C82ABC /* Homeric */,
+				84C210A9274285B900C82ABC /* Gusto */,
+				84C2093A274279B000C82ABC /* Ace */,
+				84C20939274279A600C82ABC /* Zest */,
+				84103BF0274255F100C44661 /* Punnet */,
+				840F4B15273FD369002ED470 /* Grub */,
+			);
+			path = Configs;
+			sourceTree = "<group>";
+		};
+		CF572E3A7184357FCBFC05E9 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				39C0CD9EA613C51582CAF4AD /* Pods-available_pods-Payanam.debug.xcconfig */,
+				B99FCBD7D1C8DFAB410E274F /* Pods-available_pods-Payanam.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		E81783B1285C839B009B2056 /* Spa */ = {
+			isa = PBXGroup;
+			children = (
+				E81783BB285C8790009B2056 /* GoogleService-Info.plist */,
+				E81783B2285C8409009B2056 /* Spa(Development).xcconfig */,
+				E81783B4285C842B009B2056 /* Spa(Production).xcconfig */,
+				E81783B6285C8449009B2056 /* Images.xcassets */,
+			);
+			path = Spa;
+			sourceTree = "<group>";
+		};
+		EE38252B2CB7D358005C0E42 /* Payanam */ = {
+			isa = PBXGroup;
+			children = (
+				EE3825272CB7D358005C0E42 /* GoogleService-Info.plist */,
+				EE3825282CB7D358005C0E42 /* Images.xcassets */,
+				EE3825292CB7D358005C0E42 /* Payanam(Development).xcconfig */,
+				EE38252A2CB7D358005C0E42 /* Payanam(Production).xcconfig */,
+			);
+			path = Payanam;
+			sourceTree = "<group>";
+		};
+		F49EB8FB28AE7085002888DE /* Resources-iPad */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "Resources-iPad";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E95524C2B62769D007AA49A /* KhaleejTimes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0E9552652B62769D007AA49A /* Build configuration list for PBXNativeTarget "KhaleejTimes" */;
+			buildPhases = (
+				0E95524E2B62769D007AA49A /* Sources */,
+				0E9552522B62769D007AA49A /* Frameworks */,
+				0E9552542B62769D007AA49A /* Resources */,
+				0E9552612B62769D007AA49A /* Bundle React Native code and images */,
+				0E9552622B62769D007AA49A /* Start Packager */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KhaleejTimes;
+			productName = RoyoDriverApp;
+			productReference = 0E9552682B62769D007AA49A /* KhaleejTimes.app */;
+			productType = "com.apple.product-type.application";
+		};
+		185496A029AF6DDF00E195C8 /* Emart */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 185496B629AF6DDF00E195C8 /* Build configuration list for PBXNativeTarget "Emart" */;
+			buildPhases = (
+				185496A129AF6DDF00E195C8 /* Sources */,
+				185496A529AF6DDF00E195C8 /* Frameworks */,
+				185496A629AF6DDF00E195C8 /* Resources */,
+				185496B429AF6DDF00E195C8 /* Bundle React Native code and images */,
+				185496B529AF6DDF00E195C8 /* Start Packager */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Emart;
+			productName = RoyoDriverApp;
+			productReference = 185496B929AF6DDF00E195C8 /* Emart.app */;
+			productType = "com.apple.product-type.application";
+		};
+		840F4A27273FD214002ED470 /* Grub */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 840F4A68273FD214002ED470 /* Build configuration list for PBXNativeTarget "Grub" */;
+			buildPhases = (
+				84663B99279836C100C988EF /* Start Packager */,
+				840F4A2A273FD214002ED470 /* Sources */,
+				840F4A2E273FD214002ED470 /* Frameworks */,
+				840F4A57273FD214002ED470 /* Resources */,
+				FE0D8A252A69603A0085CB40 /* Bundle React Native code and images */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Grub;
+			productName = RoyoDriverApp;
+			productReference = 840F4A6B273FD214002ED470 /* Grub.app */;
+			productType = "com.apple.product-type.application";
+		};
+		84103B272742544C00C44661 /* Punnet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84103B6C2742544C00C44661 /* Build configuration list for PBXNativeTarget "Punnet" */;
+			buildPhases = (
+				84103B292742544C00C44661 /* Start Packager */,
+				84103B2A2742544C00C44661 /* Sources */,
+				84103B2E2742544C00C44661 /* Frameworks */,
+				84103B5B2742544C00C44661 /* Resources */,
+				84103B682742544C00C44661 /* Bundle React Native code and images */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Punnet;
+			productName = RoyoDriverApp;
+			productReference = 84103B6F2742544C00C44661 /* Punnet.app */;
+			productType = "com.apple.product-type.application";
+		};
+		84103FA9274297C400C44661 /* Voltaic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84103FF0274297C400C44661 /* Build configuration list for PBXNativeTarget "Voltaic" */;
+			buildPhases = (
+				84663C402798386100C988EF /* Start Packager */,
+				84103FAC274297C400C44661 /* Sources */,
+				84103FB0274297C400C44661 /* Frameworks */,
+				84103FDF274297C400C44661 /* Resources */,
+				E84FA3FA287C4E8A008EC586 /* Bundle React Native code and images */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Voltaic;
+			productName = RoyoDriverApp;
+			productReference = 84103FF3274297C400C44661 /* Voltaic.app */;
+			productType = "com.apple.product-type.application";
+		};
+		849C2046274398C300B55B60 /* GoKab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 849C2090274398C300B55B60 /* Build configuration list for PBXNativeTarget "GoKab" */;
+			buildPhases = (
+				84F0C9E42797DE7E007379B1 /* Start Packager */,
+				849C2049274398C300B55B60 /* Sources */,
+				849C204D274398C300B55B60 /* Frameworks */,
+				849C207F274398C300B55B60 /* Resources */,
+				F81F7CBB297A614F00222E41 /* ShellScript */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GoKab;
+			productName = RoyoDriverApp;
+			productReference = 849C2093274398C300B55B60 /* GoKab.app */;
+			productType = "com.apple.product-type.application";
+		};
+		84AF045A2742AFCC00FA07EE /* Suel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84AF04A12742AFCC00FA07EE /* Build configuration list for PBXNativeTarget "Suel" */;
+			buildPhases = (
+				84AF045C2742AFCC00FA07EE /* Start Packager */,
+				84AF045D2742AFCC00FA07EE /* Sources */,
+				84AF04612742AFCC00FA07EE /* Frameworks */,
+				84AF04902742AFCC00FA07EE /* Resources */,
+				84AF049D2742AFCC00FA07EE /* Bundle React Native code and images */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Suel;
+			productName = RoyoDriverApp;
+			productReference = 84AF04A42742AFCC00FA07EE /* Suel.app */;
+			productType = "com.apple.product-type.application";
+		};
+		84AF04A62742B06600FA07EE /* Elixir */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84AF04ED2742B06600FA07EE /* Build configuration list for PBXNativeTarget "Elixir" */;
+			buildPhases = (
+				AC31B2E2F481CD5359AB97DD /* ShellScript */,
+				84AF04A82742B06600FA07EE /* Start Packager */,
+				84AF04A92742B06600FA07EE /* Sources */,
+				84AF04AD2742B06600FA07EE /* Frameworks */,
+				84AF04DC2742B06600FA07EE /* Resources */,
+				84AF04E92742B06600FA07EE /* Bundle React Native code and images */,
+				8560922F85A8338A02C34582 /* Start Packager */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Elixir;
+			productName = RoyoDriverApp;
+			productReference = 84AF04F02742B06600FA07EE /* Elixir.app */;
+			productType = "com.apple.product-type.application";
+		};
+		84C206B22742762600C82ABC /* Ace */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84C206F92742762600C82ABC /* Build configuration list for PBXNativeTarget "Ace" */;
+			buildPhases = (
+				84C206B42742762600C82ABC /* Start Packager */,
+				84C206B52742762600C82ABC /* Sources */,
+				84C206B92742762600C82ABC /* Frameworks */,
+				84C206E82742762600C82ABC /* Resources */,
+				84C206F52742762600C82ABC /* Bundle React Native code and images */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Ace;
+			productName = RoyoDriverApp;
+			productReference = 84C206FC2742762600C82ABC /* Ace.app */;
+			productType = "com.apple.product-type.application";
+		};
+		84C207412742765F00C82ABC /* Zest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84C207882742765F00C82ABC /* Build configuration list for PBXNativeTarget "Zest" */;
+			buildPhases = (
+				84C207432742765F00C82ABC /* Start Packager */,
+				84C207442742765F00C82ABC /* Sources */,
+				84C207482742765F00C82ABC /* Frameworks */,
+				84C207772742765F00C82ABC /* Resources */,
+				84C207842742765F00C82ABC /* Bundle React Native code and images */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Zest;
+			productName = RoyoDriverApp;
+			productReference = 84C2078B2742765F00C82ABC /* Zest.app */;
+			productType = "com.apple.product-type.application";
+		};
+		84C20F3E274284DB00C82ABC /* Gusto */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84C20F86274284DB00C82ABC /* Build configuration list for PBXNativeTarget "Gusto" */;
+			buildPhases = (
+				84C20F40274284DB00C82ABC /* Start Packager */,
+				84C20F41274284DB00C82ABC /* Sources */,
+				84C20F45274284DB00C82ABC /* Frameworks */,
+				84C20F75274284DB00C82ABC /* Resources */,
+				84C20F82274284DB00C82ABC /* Bundle React Native code and images */,
+				E460673EE732F06C00CE4F8E /* Bundle React Native code and images */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Gusto;
+			productName = RoyoDriverApp;
+			productReference = 84C20F89274284DB00C82ABC /* Gusto.app */;
+			productType = "com.apple.product-type.application";
+		};
+		84C20FD02742850200C82ABC /* Homeric */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84C210182742850200C82ABC /* Build configuration list for PBXNativeTarget "Homeric" */;
+			buildPhases = (
+				84C20FD22742850200C82ABC /* Start Packager */,
+				84C20FD32742850200C82ABC /* Sources */,
+				84C20FD72742850200C82ABC /* Frameworks */,
+				84C210072742850200C82ABC /* Resources */,
+				84C210142742850200C82ABC /* Bundle React Native code and images */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Homeric;
+			productName = RoyoDriverApp;
+			productReference = 84C2101B2742850200C82ABC /* Homeric.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E8C8AAE2285C814700CB232D /* Spa */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E8C8AAFB285C814700CB232D /* Build configuration list for PBXNativeTarget "Spa" */;
+			buildPhases = (
+				E8C8AAE4285C814700CB232D /* Sources */,
+				E8C8AAE8285C814700CB232D /* Frameworks */,
+				E8C8AAEA285C814700CB232D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Spa;
+			productName = RoyoDriverApp;
+			productReference = E8C8AAFE285C814700CB232D /* Spa.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EE3825072CB7D337005C0E42 /* Payanam */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EE3825202CB7D337005C0E42 /* Build configuration list for PBXNativeTarget "Payanam" */;
+			buildPhases = (
+				90A106DB1286852DC50A46EF /* [CP] Check Pods Manifest.lock */,
+				EE3825092CB7D337005C0E42 /* Start Packager */,
+				EE38250A2CB7D337005C0E42 /* Sources */,
+				EE38250E2CB7D337005C0E42 /* Frameworks */,
+				EE3825102CB7D337005C0E42 /* Resources */,
+				EE38251D2CB7D337005C0E42 /* Bundle React Native code and images */,
+				FBC7746FC4E1E3BBEEC0E1EC /* [CP] Embed Pods Frameworks */,
+				BBFA368A1EC7360209D75221 /* [CP] Copy Pods Resources */,
+				3DB0754E2D6D83D200A2CA2B /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Payanam;
+			productName = RoyoDriverApp;
+			productReference = EE3825232CB7D337005C0E42 /* Payanam.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1210;
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "RoyoDriverApp" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				840F4A27273FD214002ED470 /* Grub */,
+				84103B272742544C00C44661 /* Punnet */,
+				84103FA9274297C400C44661 /* Voltaic */,
+				84AF045A2742AFCC00FA07EE /* Suel */,
+				84AF04A62742B06600FA07EE /* Elixir */,
+				84C206B22742762600C82ABC /* Ace */,
+				84C207412742765F00C82ABC /* Zest */,
+				84C20F3E274284DB00C82ABC /* Gusto */,
+				84C20FD02742850200C82ABC /* Homeric */,
+				849C2046274398C300B55B60 /* GoKab */,
+				E8C8AAE2285C814700CB232D /* Spa */,
+				185496A029AF6DDF00E195C8 /* Emart */,
+				0E95524C2B62769D007AA49A /* KhaleejTimes */,
+				EE3825072CB7D337005C0E42 /* Payanam */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0E9552542B62769D007AA49A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E9552552B62769D007AA49A /* LaunchScreen.storyboard in Resources */,
+				0E9552562B62769D007AA49A /* Images.xcassets in Resources */,
+				0E95526E2B6277DF007AA49A /* KhaleejTimes(Development).xcconfig in Resources */,
+				0E9552582B62769D007AA49A /* campton-light.ttf in Resources */,
+				0E95526C2B6277C8007AA49A /* KhaleejTimes(Production).xcconfig in Resources */,
+				0E9552702B6277F8007AA49A /* Images.xcassets in Resources */,
+				0E9552722B627858007AA49A /* GoogleService-Info.plist in Resources */,
+				0E95525B2B62769D007AA49A /* campton-medium.ttf in Resources */,
+				0E95525C2B62769D007AA49A /* notification.mp3 in Resources */,
+				0E95525E2B62769D007AA49A /* campton-book.ttf in Resources */,
+				0E9552602B62769D007AA49A /* campton-semibold.ttf in Resources */,
+				0E9552742B627C45007AA49A /* KhaleejInfo.plist in Resources */,
+				1CACCFFC65C9CE8656A4BA3A /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		185496A629AF6DDF00E195C8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				185496A729AF6DDF00E195C8 /* LaunchScreen.storyboard in Resources */,
+				185496AB29AF6DDF00E195C8 /* Images.xcassets in Resources */,
+				845042292A4C6E6400860751 /* Emart(Production).xcconfig in Resources */,
+				185496AD29AF6DDF00E195C8 /* campton-light.ttf in Resources */,
+				8450422B2A4C6E6F00860751 /* Images.xcassets in Resources */,
+				8450422D2A4C6EEA00860751 /* GoogleService-Info.plist in Resources */,
+				185496AE29AF6DDF00E195C8 /* campton-medium.ttf in Resources */,
+				185496AF29AF6DDF00E195C8 /* notification.mp3 in Resources */,
+				18FBE03A29B7598A00619CA5 /* EmartInfo.plist in Resources */,
+				185496B229AF6DDF00E195C8 /* campton-book.ttf in Resources */,
+				845042252A4C6DB300860751 /* Emart(Development).xcconfig in Resources */,
+				185496B329AF6DDF00E195C8 /* campton-semibold.ttf in Resources */,
+				F2BA9C2BF70B608AA9236B91 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		840F4A57273FD214002ED470 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				840F4A58273FD214002ED470 /* LaunchScreen.storyboard in Resources */,
+				840F4A5A273FD214002ED470 /* Images.xcassets in Resources */,
+				840F4A5B273FD214002ED470 /* campton-light.ttf in Resources */,
+				840F4A5C273FD214002ED470 /* campton-medium.ttf in Resources */,
+				840F4CDE273FD554002ED470 /* GoogleService-Info.plist in Resources */,
+				840F4A5D273FD214002ED470 /* notification.mp3 in Resources */,
+				840F4A5E273FD214002ED470 /* campton-book.ttf in Resources */,
+				840F4C6C273FD4EE002ED470 /* Images.xcassets in Resources */,
+				840F4D18273FD591002ED470 /* GrubInfo.plist in Resources */,
+				840F4B87273FD390002ED470 /* Grub(Development).xcconfig in Resources */,
+				840F4BC1273FD3AE002ED470 /* Grub(Production).xcconfig in Resources */,
+				840F4A63273FD214002ED470 /* campton-semibold.ttf in Resources */,
+				6D0A67DEDB0070A9220E6BF4 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84103B5B2742544C00C44661 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84103B5C2742544C00C44661 /* LaunchScreen.storyboard in Resources */,
+				84103B5E2742544C00C44661 /* Images.xcassets in Resources */,
+				84103B5F2742544C00C44661 /* campton-light.ttf in Resources */,
+				84103CB32742564500C44661 /* Images.xcassets in Resources */,
+				84103CF42742591000C44661 /* GoogleService-Info.plist in Resources */,
+				84103C722742563300C44661 /* Punnet(Production).xcconfig in Resources */,
+				84103D352742593200C44661 /* PunnetInfo.plist in Resources */,
+				84103B602742544C00C44661 /* campton-medium.ttf in Resources */,
+				84103B612742544C00C44661 /* notification.mp3 in Resources */,
+				84103B622742544C00C44661 /* campton-book.ttf in Resources */,
+				84103B672742544C00C44661 /* campton-semibold.ttf in Resources */,
+				84103BF22742561400C44661 /* Punnet(Development).xcconfig in Resources */,
+				0713527C284DF8D2A109CE3E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84103FDF274297C400C44661 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84103FE0274297C400C44661 /* LaunchScreen.storyboard in Resources */,
+				84103FE2274297C400C44661 /* Images.xcassets in Resources */,
+				8410418B274298E000C44661 /* Voltaic(Production).xcconfig in Resources */,
+				84103FE3274297C400C44661 /* campton-light.ttf in Resources */,
+				84103FE4274297C400C44661 /* campton-medium.ttf in Resources */,
+				841041D0274298FB00C44661 /* Images.xcassets in Resources */,
+				84103FE5274297C400C44661 /* notification.mp3 in Resources */,
+				84104103274298C300C44661 /* Voltaic(Development).xcconfig in Resources */,
+				8410421527429A4A00C44661 /* GoogleService-Info.plist in Resources */,
+				84103FE6274297C400C44661 /* campton-book.ttf in Resources */,
+				8410425A27429A6900C44661 /* VoltaicInfo.plist in Resources */,
+				84103FEB274297C400C44661 /* campton-semibold.ttf in Resources */,
+				52B7F079842048A2B1FE8416 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		849C207F274398C300B55B60 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				849C2080274398C300B55B60 /* LaunchScreen.storyboard in Resources */,
+				849C221627439A1E00B55B60 /* GoKab(Production).xcconfig in Resources */,
+				849C2082274398C300B55B60 /* Images.xcassets in Resources */,
+				849C2083274398C300B55B60 /* campton-light.ttf in Resources */,
+				849C2084274398C300B55B60 /* campton-medium.ttf in Resources */,
+				849C226127439A3300B55B60 /* Images.xcassets in Resources */,
+				849C2182274399FD00B55B60 /* GoKab(Development).xcconfig in Resources */,
+				849C2085274398C300B55B60 /* notification.mp3 in Resources */,
+				849C22AC27439A9300B55B60 /* GoogleService-Info.plist in Resources */,
+				849C2086274398C300B55B60 /* campton-book.ttf in Resources */,
+				849C208B274398C300B55B60 /* campton-semibold.ttf in Resources */,
+				D54F361B197E5CCCB9866178 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84AF04902742AFCC00FA07EE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84AF04912742AFCC00FA07EE /* LaunchScreen.storyboard in Resources */,
+				841505B32743900300907D84 /* SuelInfo.plist in Resources */,
+				84AF04932742AFCC00FA07EE /* Images.xcassets in Resources */,
+				84AF04942742AFCC00FA07EE /* campton-light.ttf in Resources */,
+				84AF04952742AFCC00FA07EE /* campton-medium.ttf in Resources */,
+				84AF04962742AFCC00FA07EE /* notification.mp3 in Resources */,
+				8453A5302742B1A80018C8E4 /* Images.xcassets in Resources */,
+				84AF04972742AFCC00FA07EE /* campton-book.ttf in Resources */,
+				8453A6D92742B4190018C8E4 /* GoogleService-Info.plist in Resources */,
+				8453A4A22742B1710018C8E4 /* Suel(Development).xcconfig in Resources */,
+				8453A4E92742B1940018C8E4 /* Suel(Production).xcconfig in Resources */,
+				84AF049C2742AFCC00FA07EE /* campton-semibold.ttf in Resources */,
+				14CE730A58D94534518257DF /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84AF04DC2742B06600FA07EE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84AF04DD2742B06600FA07EE /* LaunchScreen.storyboard in Resources */,
+				8453A5BD2742B1F50018C8E4 /* Elixir(Development).xcconfig in Resources */,
+				84AF04DF2742B06600FA07EE /* Images.xcassets in Resources */,
+				84AF04E02742B06600FA07EE /* campton-light.ttf in Resources */,
+				841506492743928500907D84 /* ElixirInfo.plist in Resources */,
+				84AF04E12742B06600FA07EE /* campton-medium.ttf in Resources */,
+				8453A6062742B22A0018C8E4 /* Images.xcassets in Resources */,
+				84AF04E22742B06600FA07EE /* notification.mp3 in Resources */,
+				84AF04E32742B06600FA07EE /* campton-book.ttf in Resources */,
+				8453A6922742B3D50018C8E4 /* GoogleService-Info.plist in Resources */,
+				84AF04E82742B06600FA07EE /* campton-semibold.ttf in Resources */,
+				8453A6042742B2190018C8E4 /* Elixir(Production).xcconfig in Resources */,
+				ADE0D58FF02965C18710D5F0 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84C206E82742762600C82ABC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84C2093C274279C800C82ABC /* Images.xcassets in Resources */,
+				84C206E92742762600C82ABC /* LaunchScreen.storyboard in Resources */,
+				84C20B6927427AD800C82ABC /* Ace(Development).xcconfig in Resources */,
+				84C206EB2742762600C82ABC /* Images.xcassets in Resources */,
+				84C206EC2742762600C82ABC /* campton-light.ttf in Resources */,
+				84C206ED2742762600C82ABC /* campton-medium.ttf in Resources */,
+				84C206EE2742762600C82ABC /* notification.mp3 in Resources */,
+				84C20BF527427BB300C82ABC /* AceInfo.plist in Resources */,
+				84C20BAF27427AEB00C82ABC /* Ace(Production).xcconfig in Resources */,
+				84C20A5127427A5200C82ABC /* GoogleService-Info.plist in Resources */,
+				84C206EF2742762600C82ABC /* campton-book.ttf in Resources */,
+				84C206F42742762600C82ABC /* campton-semibold.ttf in Resources */,
+				D37649AC6E66B6E7070B1AE4 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84C207772742765F00C82ABC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84C209C727427A3700C82ABC /* Images.xcassets in Resources */,
+				84C207782742765F00C82ABC /* LaunchScreen.storyboard in Resources */,
+				84C20B2327427ABB00C82ABC /* Zest(Development).xcconfig in Resources */,
+				84C20ADD27427AA200C82ABC /* Zest(Production).xcconfig in Resources */,
+				84C2077A2742765F00C82ABC /* Images.xcassets in Resources */,
+				84C2077B2742765F00C82ABC /* campton-light.ttf in Resources */,
+				84C2077C2742765F00C82ABC /* campton-medium.ttf in Resources */,
+				84C20C3B27427BC600C82ABC /* ZestInfo.plist in Resources */,
+				84C2077D2742765F00C82ABC /* notification.mp3 in Resources */,
+				84C20A9727427A6900C82ABC /* GoogleService-Info.plist in Resources */,
+				84C2077E2742765F00C82ABC /* campton-book.ttf in Resources */,
+				84C207832742765F00C82ABC /* campton-semibold.ttf in Resources */,
+				A20C03A96BFFC459153001E9 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84C20F75274284DB00C82ABC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84C20F76274284DB00C82ABC /* LaunchScreen.storyboard in Resources */,
+				84C20F78274284DB00C82ABC /* Images.xcassets in Resources */,
+				84C210F4274285EB00C82ABC /* Images.xcassets in Resources */,
+				84C20F79274284DB00C82ABC /* campton-light.ttf in Resources */,
+				84C20F7A274284DB00C82ABC /* campton-medium.ttf in Resources */,
+				84C214062742882700C82ABC /* GustoInfo.plist in Resources */,
+				84C20F7B274284DB00C82ABC /* notification.mp3 in Resources */,
+				84C213BE274287A700C82ABC /* Gusto(Production).xcconfig in Resources */,
+				84C2129E274286F800C82ABC /* GoogleService-Info.plist in Resources */,
+				84C20F7C274284DB00C82ABC /* campton-book.ttf in Resources */,
+				84C20F81274284DB00C82ABC /* campton-semibold.ttf in Resources */,
+				84C213762742879100C82ABC /* Gusto(Development).xcconfig in Resources */,
+				95BF85C48565CBE4D8E276BD /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84C210072742850200C82ABC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84C210082742850200C82ABC /* LaunchScreen.storyboard in Resources */,
+				84C2100A2742850200C82ABC /* Images.xcassets in Resources */,
+				84C210AC274285DE00C82ABC /* Images.xcassets in Resources */,
+				84C212E62742873A00C82ABC /* Homeric(Production).xcconfig in Resources */,
+				84C2100B2742850200C82ABC /* campton-light.ttf in Resources */,
+				84C2100C2742850200C82ABC /* campton-medium.ttf in Resources */,
+				84C2100D2742850200C82ABC /* notification.mp3 in Resources */,
+				84C21256274286CE00C82ABC /* GoogleService-Info.plist in Resources */,
+				84C2144E2742883E00C82ABC /* HomericInfo.plist in Resources */,
+				84C2100E2742850200C82ABC /* campton-book.ttf in Resources */,
+				84C210132742850200C82ABC /* campton-semibold.ttf in Resources */,
+				84C2132E2742877600C82ABC /* Homeric(Development).xcconfig in Resources */,
+				D1DF3A24A805992FD557F7FF /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E8C8AAEA285C814700CB232D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8C8AAEB285C814700CB232D /* LaunchScreen.storyboard in Resources */,
+				E8C8AAEE285C814700CB232D /* Images.xcassets in Resources */,
+				E81783B3285C840A009B2056 /* Spa(Development).xcconfig in Resources */,
+				E81783B5285C842B009B2056 /* Spa(Production).xcconfig in Resources */,
+				E8C8AAEF285C814700CB232D /* campton-light.ttf in Resources */,
+				E8C8AAF0285C814700CB232D /* campton-medium.ttf in Resources */,
+				E8C8AAF2285C814700CB232D /* notification.mp3 in Resources */,
+				E81783B9285C84F0009B2056 /* SpaInfo.plist in Resources */,
+				E81783B7285C8449009B2056 /* Images.xcassets in Resources */,
+				E8C8AAF3285C814700CB232D /* campton-book.ttf in Resources */,
+				E8C8AAF7285C814700CB232D /* campton-semibold.ttf in Resources */,
+				E81783BC285C8791009B2056 /* GoogleService-Info.plist in Resources */,
+				6DB0B6A91CCE215B3120C622 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE3825102CB7D337005C0E42 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE3825112CB7D337005C0E42 /* Images.xcassets in Resources */,
+				EE3825262CB7D34D005C0E42 /* PayanamInfo.plist in Resources */,
+				EE3825122CB7D337005C0E42 /* LaunchScreen.storyboard in Resources */,
+				EE3825142CB7D337005C0E42 /* Images.xcassets in Resources */,
+				EE3825152CB7D337005C0E42 /* campton-light.ttf in Resources */,
+				EE3825162CB7D337005C0E42 /* campton-medium.ttf in Resources */,
+				EE3825172CB7D337005C0E42 /* notification.mp3 in Resources */,
+				EE38252C2CB7D358005C0E42 /* GoogleService-Info.plist in Resources */,
+				EE38252D2CB7D358005C0E42 /* Payanam(Development).xcconfig in Resources */,
+				EE38252E2CB7D358005C0E42 /* Images.xcassets in Resources */,
+				EE38252F2CB7D358005C0E42 /* Payanam(Production).xcconfig in Resources */,
+				EE38251B2CB7D337005C0E42 /* campton-book.ttf in Resources */,
+				EE38251C2CB7D337005C0E42 /* campton-semibold.ttf in Resources */,
+				A784F8816BFF9B8610F0C1B4 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0E9552612B62769D007AA49A /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-available_pods-Zest/Pods-available_pods-Zest-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		0E9552622B62769D007AA49A /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n\n\n";
+		};
+		185496B429AF6DDF00E195C8 /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-available_pods-Zest/Pods-available_pods-Zest-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		185496B529AF6DDF00E195C8 /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n\n\n";
+		};
+		84103B292742544C00C44661 /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+		84103B682742544C00C44661 /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		84663B99279836C100C988EF /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n";
+		};
+		84663C402798386100C988EF /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		84AF045C2742AFCC00FA07EE /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-available_pods-Cabdelivr/Pods-available_pods-Cabdelivr-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+		84AF049D2742AFCC00FA07EE /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		84AF04A82742B06600FA07EE /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-available_pods-Carroai/Pods-available_pods-Carroai-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+		84AF04E92742B06600FA07EE /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		84C206B42742762600C82ABC /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+		84C206F52742762600C82ABC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		84C207432742765F00C82ABC /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+		84C207842742765F00C82ABC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		84C20F40274284DB00C82ABC /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-available_pods-ShooraFresh/Pods-available_pods-ShooraFresh-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+		84C20F82274284DB00C82ABC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		84C20FD22742850200C82ABC /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+		84C210142742850200C82ABC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		84F0C9E42797DE7E007379B1 /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		8560922F85A8338A02C34582 /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-available_pods-Elixir/Pods-available_pods-Elixir-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-available_pods-Elixir/Pods-available_pods-Elixir-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-available_pods-Elixir/Pods-available_pods-Elixir-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		90A106DB1286852DC50A46EF /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-available_pods-Payanam-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		AC31B2E2F481CD5359AB97DD /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-available_pods-Elixir-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BBFA368A1EC7360209D75221 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-available_pods-Payanam/Pods-available_pods-Payanam-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E460673EE732F06C00CE4F8E /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-available_pods-Gusto/Pods-available_pods-Gusto-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-available_pods-Gusto/Pods-available_pods-Gusto-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-available_pods-Gusto/Pods-available_pods-Gusto-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E84FA3FA287C4E8A008EC586 /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		EE3825092CB7D337005C0E42 /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+		EE38251D2CB7D337005C0E42 /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n \nWITH_ENVIRONMENT=\"../node_modules/react-native/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"../node_modules/react-native/scripts/react-native-xcode.sh\"\n \n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n \n";
+		};
+		F81F7CBB297A614F00222E41 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "";
+		};
+		FBC7746FC4E1E3BBEEC0E1EC /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-available_pods-Payanam/Pods-available_pods-Payanam-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		FE0D8A252A69603A0085CB40 /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0E95524E2B62769D007AA49A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E95524F2B62769D007AA49A /* AppDelegate.m in Sources */,
+				0E9552502B62769D007AA49A /* RoyoDriverApp.swift in Sources */,
+				0E9552512B62769D007AA49A /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		185496A129AF6DDF00E195C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				185496A229AF6DDF00E195C8 /* AppDelegate.m in Sources */,
+				185496A329AF6DDF00E195C8 /* RoyoDriverApp.swift in Sources */,
+				185496A429AF6DDF00E195C8 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		840F4A2A273FD214002ED470 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E52C5202C8EF6390045C139 /* AppDelegate.mm in Sources */,
+				84961B1727EB05D400B58C31 /* RoyoDriverApp.swift in Sources */,
+				840F4A2D273FD214002ED470 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84103B2A2742544C00C44661 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84103B2B2742544C00C44661 /* AppDelegate.m in Sources */,
+				84961B1E27EB05D400B58C31 /* RoyoDriverApp.swift in Sources */,
+				84103B2D2742544C00C44661 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84103FAC274297C400C44661 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84103FAD274297C400C44661 /* AppDelegate.m in Sources */,
+				84961B2227EB05D400B58C31 /* RoyoDriverApp.swift in Sources */,
+				84103FAF274297C400C44661 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		849C2049274398C300B55B60 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4EA3556A2C8EFF0D005E6A4A /* AppDelegate.mm in Sources */,
+				84961B2D27EB05D400B58C31 /* RoyoDriverApp.swift in Sources */,
+				849C204C274398C300B55B60 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84AF045D2742AFCC00FA07EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84AF045E2742AFCC00FA07EE /* AppDelegate.m in Sources */,
+				84961B2327EB05D400B58C31 /* RoyoDriverApp.swift in Sources */,
+				84AF04602742AFCC00FA07EE /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84AF04A92742B06600FA07EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84AF04AA2742B06600FA07EE /* AppDelegate.m in Sources */,
+				84961B2427EB05D400B58C31 /* RoyoDriverApp.swift in Sources */,
+				84AF04AC2742B06600FA07EE /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84C206B52742762600C82ABC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED83E4052BEB687A00CFDE52 /* AppDelegate.mm in Sources */,
+				84961B2527EB05D400B58C31 /* RoyoDriverApp.swift in Sources */,
+				84C206B82742762600C82ABC /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84C207442742765F00C82ABC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4EA3556B2C8F0065005E6A4A /* AppDelegate.mm in Sources */,
+				84961B2627EB05D400B58C31 /* RoyoDriverApp.swift in Sources */,
+				84C207472742765F00C82ABC /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84C20F41274284DB00C82ABC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84C20F42274284DB00C82ABC /* AppDelegate.m in Sources */,
+				84961B2727EB05D400B58C31 /* RoyoDriverApp.swift in Sources */,
+				84C20F44274284DB00C82ABC /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84C20FD32742850200C82ABC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84C20FD42742850200C82ABC /* AppDelegate.m in Sources */,
+				84961B2827EB05D400B58C31 /* RoyoDriverApp.swift in Sources */,
+				84C20FD62742850200C82ABC /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E8C8AAE4285C814700CB232D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8C8AAE5285C814700CB232D /* AppDelegate.m in Sources */,
+				E8C8AAE6285C814700CB232D /* RoyoDriverApp.swift in Sources */,
+				E8C8AAE7285C814700CB232D /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE38250A2CB7D337005C0E42 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE38250B2CB7D337005C0E42 /* AppDelegate.mm in Sources */,
+				EE38250C2CB7D337005C0E42 /* RoyoDriverApp.swift in Sources */,
+				EE38250D2CB7D337005C0E42 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0E9552662B62769D007AA49A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0E95526D2B6277DF007AA49A /* KhaleejTimes(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = KhaleejTimes.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(SDKROOT)/usr/lib/swift",
+					"$(inherited)",
+					"\"$(SRCROOT)/$(PROJECT_APP_NAME)\"",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.khaleejTimes.royodispatcher;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		0E9552672B62769D007AA49A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0E95526B2B6277C8007AA49A /* KhaleejTimes(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = KhaleejTimes.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 6FXUMT5X23;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(SDKROOT)/usr/lib/swift",
+					"$(inherited)",
+					"\"$(SRCROOT)/$(PROJECT_APP_NAME)\"",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.khaleejTimes.royodispatcher;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = KhaleejTimes;
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		185496B729AF6DDF00E195C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 845042242A4C6DB300860751 /* Emart(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(SDKROOT)/usr/lib/swift",
+					"$(inherited)",
+					"\"$(SRCROOT)/$(PROJECT_APP_NAME)\"",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.emart.dispatcher;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		185496B829AF6DDF00E195C8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 845042282A4C6E6400860751 /* Emart(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 6FXUMT5X23;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(SDKROOT)/usr/lib/swift",
+					"$(inherited)",
+					"\"$(SRCROOT)/$(PROJECT_APP_NAME)\"",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "Emart Driver";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Emart Driver";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CC = "";
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CXX = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD = "";
+				LDPLUSPLUS = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = "$(SDKROOT)/usr/lib/swift\"$(inherited)\"";
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_LDFLAGS = "$(inherited)  ";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				USE_HERMES = true;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CC = "";
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				CXX = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD = "";
+				LDPLUSPLUS = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = "$(SDKROOT)/usr/lib/swift\"$(inherited)\"";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "$(inherited)  ";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				USE_HERMES = true;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		840F4A69273FD214002ED470 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 840F4B86273FD390002ED470 /* Grub(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				ENABLE_BITCODE = NO;
+				EXCLUDED_ARCHS = arm64;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		840F4A6A273FD214002ED470 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 840F4BC0273FD3AE002ED470 /* Grub(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		84103B6D2742544C00C44661 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 84103BF12742561400C44661 /* Punnet(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		84103B6E2742544C00C44661 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 84103C712742563300C44661 /* Punnet(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "Punnet Dispatch[App Store]";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		84103FF1274297C400C44661 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 84104102274298C300C44661 /* Voltaic(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				ENABLE_BITCODE = NO;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		84103FF2274297C400C44661 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8410418A274298DC00C44661 /* Voltaic(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "Voltaic Dispatch[App Store]";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		849C2091274398C300B55B60 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 849C2181274399FD00B55B60 /* GoKab(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				ENABLE_BITCODE = NO;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		849C2092274398C300B55B60 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 849C221527439A1E00B55B60 /* GoKab(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		84AF04A22742AFCC00FA07EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8453A4A12742B1710018C8E4 /* Suel(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				ENABLE_BITCODE = NO;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		84AF04A32742AFCC00FA07EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8453A4E82742B1940018C8E4 /* Suel(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "Suel Dispatch[App Store]";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		84AF04EE2742B06600FA07EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8453A5BC2742B1F50018C8E4 /* Elixir(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				ENABLE_BITCODE = NO;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		84AF04EF2742B06600FA07EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8453A6032742B2190018C8E4 /* Elixir(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "Elixir Driver";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		84C206FA2742762600C82ABC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 84C20B6827427AD800C82ABC /* Ace(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		84C206FB2742762600C82ABC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 84C20BAE27427AEB00C82ABC /* Ace(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 6FXUMT5X23;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "Ace Dispatch[App Store]";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Ace Dispatch";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		84C207892742765F00C82ABC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 84C20B2227427ABB00C82ABC /* Zest(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				ENABLE_BITCODE = NO;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		84C2078A2742765F00C82ABC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 84C20ADC27427AA200C82ABC /* Zest(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		84C20F87274284DB00C82ABC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 84C213752742879100C82ABC /* Gusto(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				ENABLE_BITCODE = NO;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		84C20F88274284DB00C82ABC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 84C213BD274287A700C82ABC /* Gusto(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "Gusto Dispatch[App Store]";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		84C210192742850200C82ABC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 84C2132D2742877600C82ABC /* Homeric(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				ENABLE_BITCODE = NO;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		84C2101A2742850200C82ABC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 84C212E52742873A00C82ABC /* Homeric(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "Homeric Dispatch[App Store";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		E8C8AAFC285C814700CB232D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E81783B2285C8409009B2056 /* Spa(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(SDKROOT)/usr/lib/swift",
+					"$(inherited)",
+					"\"$(SRCROOT)/$(PROJECT_APP_NAME)\"",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		E8C8AAFD285C814700CB232D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E81783B4285C842B009B2056 /* Spa(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 6FXUMT5X23;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(SDKROOT)/usr/lib/swift",
+					"$(inherited)",
+					"\"$(SRCROOT)/$(PROJECT_APP_NAME)\"",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "Spa Dispatcher";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		EE3825212CB7D337005C0E42 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EE3825292CB7D358005C0E42 /* Payanam(Development).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = CG2QDDDVLS;
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		EE3825222CB7D337005C0E42 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EE38252A2CB7D358005C0E42 /* Payanam(Production).xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = RoyoDriverApp/RoyoDriverAppRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(PROJECT_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = CG2QDDDVLS;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "$(SRCROOT)/Plists/$(PROJECT_PLIST).plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = "$(PROJECT_APP_VERSION)";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PROJECT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROJECT_APP_NAME = "${PROJECT_APP_NAME}";
+				PROJECT_APP_VERSION = "$(PROJECT_APP_VERSION)";
+				PROJECT_BUILD_NUMBER = "$(PROJECT_BUILD_NUMBER)";
+				PROJECT_BUNDLE_ID = "$(PROJECT_BUNDLE_ID)";
+				PROJECT_NAME = "${PROJECT_NAME}";
+				PROJECT_PLIST = "$(PROJECT_PLIST)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "RoyoDriverApp-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0E9552652B62769D007AA49A /* Build configuration list for PBXNativeTarget "KhaleejTimes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0E9552662B62769D007AA49A /* Debug */,
+				0E9552672B62769D007AA49A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		185496B629AF6DDF00E195C8 /* Build configuration list for PBXNativeTarget "Emart" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				185496B729AF6DDF00E195C8 /* Debug */,
+				185496B829AF6DDF00E195C8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "RoyoDriverApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		840F4A68273FD214002ED470 /* Build configuration list for PBXNativeTarget "Grub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				840F4A69273FD214002ED470 /* Debug */,
+				840F4A6A273FD214002ED470 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84103B6C2742544C00C44661 /* Build configuration list for PBXNativeTarget "Punnet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84103B6D2742544C00C44661 /* Debug */,
+				84103B6E2742544C00C44661 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84103FF0274297C400C44661 /* Build configuration list for PBXNativeTarget "Voltaic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84103FF1274297C400C44661 /* Debug */,
+				84103FF2274297C400C44661 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		849C2090274398C300B55B60 /* Build configuration list for PBXNativeTarget "GoKab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				849C2091274398C300B55B60 /* Debug */,
+				849C2092274398C300B55B60 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84AF04A12742AFCC00FA07EE /* Build configuration list for PBXNativeTarget "Suel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84AF04A22742AFCC00FA07EE /* Debug */,
+				84AF04A32742AFCC00FA07EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84AF04ED2742B06600FA07EE /* Build configuration list for PBXNativeTarget "Elixir" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84AF04EE2742B06600FA07EE /* Debug */,
+				84AF04EF2742B06600FA07EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84C206F92742762600C82ABC /* Build configuration list for PBXNativeTarget "Ace" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84C206FA2742762600C82ABC /* Debug */,
+				84C206FB2742762600C82ABC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84C207882742765F00C82ABC /* Build configuration list for PBXNativeTarget "Zest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84C207892742765F00C82ABC /* Debug */,
+				84C2078A2742765F00C82ABC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84C20F86274284DB00C82ABC /* Build configuration list for PBXNativeTarget "Gusto" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84C20F87274284DB00C82ABC /* Debug */,
+				84C20F88274284DB00C82ABC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84C210182742850200C82ABC /* Build configuration list for PBXNativeTarget "Homeric" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84C210192742850200C82ABC /* Debug */,
+				84C2101A2742850200C82ABC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E8C8AAFB285C814700CB232D /* Build configuration list for PBXNativeTarget "Spa" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E8C8AAFC285C814700CB232D /* Debug */,
+				E8C8AAFD285C814700CB232D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EE3825202CB7D337005C0E42 /* Build configuration list for PBXNativeTarget "Payanam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE3825212CB7D337005C0E42 /* Debug */,
+				EE3825222CB7D337005C0E42 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}
